@@ -7,22 +7,19 @@ A cloud-native centralized logging platform built using AWS ECS Fargate, Amazon 
 # 📸 Project Preview
 
 ## 🖥️ Running Application
-![Running Application](screenshots/application-running.png)
+![Running Application](screenshots/application.png)
 
 ## ☁️ Amazon ECS Service
-![ECS Service](screenshots/ecs-service.png)
+![Amazon ECS Service](screenshots/ecs.png)
 
 ## 📊 Amazon CloudWatch Logs
-![CloudWatch Logs](screenshots/cloudwatch-logs.png)
+![Amazon CloudWatch Logs](screenshots/cloudwatch.png)
 
-## 🐳 Amazon ECR Repository
-![Amazon ECR](screenshots/ecr.png)
+## 📦 Amazon ECR Repository
+![Amazon ECR Repository](screenshots/ecr.png)
 
 ## ⚙️ AWS CodeBuild
-![CodeBuild](screenshots/codebuild-success.png)
-
-## 🏗️ ECS Cluster
-![ECS Cluster](screenshots/ecs-cluster.png)
+![AWS CodeBuild](screenshots/codebuild.png)
 
 ---
 

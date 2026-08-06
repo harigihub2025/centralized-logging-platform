@@ -1,25 +1,26 @@
 from flask import Flask
 import logging
+import sys
 
 app = Flask(__name__)
 
 logging.basicConfig(
-    filename='application.log',
     level=logging.INFO,
-    format='%(asctime)s %(levelname)s %(message)s'
+    format='%(asctime)s %(levelname)s %(message)s',
+    handlers=[logging.StreamHandler(sys.stdout)]
 )
 
 @app.route('/')
 def home():
-    logging.info("Home page accessed")
+    app.logger.info("Home page accessed")
     return "Centralized Logging Platform Running Successfully!"
 
 @app.route('/error')
 def error():
     try:
         x = 10 / 0
-    except Exception as e:
-        logging.error(f"Error occurred: {e}")
+    except Exception:
+        app.logger.exception("Error occurred")
         return "Error Logged Successfully"
 
 if __name__ == "__main__":
